@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 97.6%;
+    --foreground: 213 100% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 213 100% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 213 100% 10%;
+
+    --primary: 210 96% 33%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 213 100% 10%;
+
+    --muted: 220 14% 96%;
+    --muted-foreground: 223 13% 50%;
+
+    --accent: 212 100% 17%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 210 96% 33%;
+
+    --radius: 0.5rem;
+
+    /* ChurnAI brand tokens */
+    --brand-navy: 213 100% 10%;
+    --brand-navy-light: 212 100% 17%;
+    --brand-azure: 210 96% 33%;
+    --brand-steel: 223 13% 63%;
+    --brand-alabaster: 0 0% 97.6%;
+
+    /* Risk semantic tokens */
+    --risk-critical: 0 84% 40%;
+    --risk-critical-foreground: 0 0% 100%;
+    --risk-critical-bg: 0 60% 95%;
+    --risk-high: 25 90% 38%;
+    --risk-high-foreground: 0 0% 100%;
+    --risk-high-bg: 25 70% 94%;
+    --risk-medium: 45 80% 35%;
+    --risk-medium-foreground: 45 80% 12%;
+    --risk-medium-bg: 45 70% 93%;
+    --risk-low: 142 60% 32%;
+    --risk-low-foreground: 0 0% 100%;
+    --risk-low-bg: 142 50% 94%;
+
+    /* Sidebar */
+    --sidebar-background: 213 100% 10%;
+    --sidebar-foreground: 0 0% 90%;
+    --sidebar-primary: 210 96% 33%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 212 100% 17%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 212 100% 17%;
+    --sidebar-ring: 210 96% 33%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer utilities {
+  .risk-badge-critico {
+    @apply border-[hsl(var(--risk-critical)/0.2)] bg-[hsl(var(--risk-critical-bg))] text-[hsl(var(--risk-critical))] hover:border-[hsl(var(--risk-critical)/0.32)] hover:bg-[hsl(var(--risk-critical-bg))] hover:text-[hsl(var(--risk-critical))];
+  }
+  .risk-badge-alto {
+    @apply border-[hsl(var(--risk-high)/0.2)] bg-[hsl(var(--risk-high-bg))] text-[hsl(var(--risk-high))] hover:border-[hsl(var(--risk-high)/0.32)] hover:bg-[hsl(var(--risk-high-bg))] hover:text-[hsl(var(--risk-high))];
+  }
+  .risk-badge-medio {
+    @apply border-[hsl(var(--risk-medium)/0.2)] bg-[hsl(var(--risk-medium-bg))] text-[hsl(var(--risk-medium))] hover:border-[hsl(var(--risk-medium)/0.32)] hover:bg-[hsl(var(--risk-medium-bg))] hover:text-[hsl(var(--risk-medium))];
+  }
+  .risk-badge-baixo {
+    @apply border-[hsl(var(--risk-low)/0.2)] bg-[hsl(var(--risk-low-bg))] text-[hsl(var(--risk-low))] hover:border-[hsl(var(--risk-low)/0.32)] hover:bg-[hsl(var(--risk-low-bg))] hover:text-[hsl(var(--risk-low))];
+  }
+}
